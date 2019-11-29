@@ -1,18 +1,18 @@
-# == VIM
+#  VIM
 * (en el putty hay que poner en keyboard en Xterm R6)
-# == Eliminar espacios en banco / Remove whitespaces
+# Eliminar espacios en banco / Remove whitespaces
 * :%s/\s\+//g
-# === Como eliminar todos los retornos de carro en vim.
+## Como eliminar todos los retornos de carro en vim.
 
 :%s/\r//g
 
-# == Borrar caracter '^M'
+# Borrar caracter '^M'
 
 :%s/\r//g
 
 Otra forma: <Esc>:%s/<Ctrl-V><Ctrl-M>//g
 
-# === Insertar Comentarios
+# Insertar Comentarios
 
 Primero debemos seleccionar las líneas que queremos comentar:/
 1.- Presionamos CTRL-v para ponernos en modo visual de bloques./
@@ -33,6 +33,6 @@ Y también convertir los ESPACIOS  a TABS
 :set et!
 :ret!
 ]]
-# == Edicion - Hacer y deshacer 
+#  Edicion - Hacer y deshacer 
 * Pulsar ESC y r >> deshacemos
 * CTRL + r >> Rehacemos
