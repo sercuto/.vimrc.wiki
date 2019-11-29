@@ -1,1 +1,1 @@
-Welcome to the .vimrc wiki!
+Bienvenidos a un tutorial de Vim
