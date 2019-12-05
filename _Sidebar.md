@@ -1,4 +1,4 @@
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [Link1](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [Link2](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [Link2](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Home](https://github.com/sercuto/.vimrc/wiki/Tutorial-.vimrc)
+* [Link1](https://github.com/sercuto/.vimrc/wiki/Tutorial-.vimrc)
+* [Link2](https://github.com/sercuto/.vimrc/wiki/Tutorial-.vimrc)
+* [Link2](https://github.com/sercuto/.vimrc/wiki/Tutorial-.vimrc)
